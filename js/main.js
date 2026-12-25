@@ -4,7 +4,7 @@
    2) клапан отгибается        0.04 → 0.22
    3) листок выезжает          0.18 → 0.55
    4) листок растёт на экран   0.55 → 0.85
-   5) сайт появляется          p > 0.72
+   5) сайт появляется          p > 0.72 (один раз, без скрытия)
    ============================================================ */
 const root = document.documentElement;
 const stage = document.getElementById('stage');
@@ -15,7 +15,6 @@ function phase(p, a, b){
 }
 
 function getScrollDistance(){
-  /* было 1.6 — стало 2.4: анимация медленнее, листок не улетает */
   return stage.offsetHeight * 2.4;
 }
 
@@ -38,22 +37,10 @@ function updateStage(){
   root.style.setProperty('--p-letter', pLetter.toFixed(4));
   root.style.setProperty('--p-grow',   pGrow.toFixed(4));
 
-  /* сайт появляется раньше — на 0.72, чтобы hero не уехал за экран */
-  if (p > 0.72){
-    if (!siteShown){
-      siteShown = true;
-      site.classList.add('visible');
-      /* мягко подскроллить к началу сайта, чтобы hero был в кадре */
-      requestAnimationFrame(()=>{
-        const top = site.getBoundingClientRect().top + window.scrollY - 40;
-        window.scrollTo({top, behavior:'smooth'});
-      });
-    }
-  } else {
-    if (siteShown){
-      siteShown = false;
-      site.classList.remove('visible');
-    }
+  /* сайт показываем ОДИН РАЗ и не скрываем обратно */
+  if (!siteShown && p > 0.72){
+    siteShown = true;
+    site.classList.add('visible');
   }
 }
 
