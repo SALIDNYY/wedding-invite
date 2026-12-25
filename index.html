@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Иван & Анна — приглашение на свадьбу</title>
+<meta name="description" content="Приглашаем на нашу свадьбу 12 сентября 2026 года">
+<meta property="og:title" content="Иван & Анна — приглашение на свадьбу">
+<meta property="og:description" content="Приглашаем на нашу свадьбу!">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Marck+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ========== СЦЕНА ========== -->
+<div class="stage" id="stage" aria-hidden="true">
+  <div class="envelope-wrap">
+    <div class="envelope"></div>
+
+    <div class="letter">
+      <div class="letter-content">
+        <h1>Иван &amp; Анна</h1>
+        <p>приглашают на свадьбу</p>
+      </div>
+    </div>
+
+    <div class="pocket">
+      <div class="left"></div>
+      <div class="right"></div>
+      <div class="bottom"></div>
+    </div>
+
+    <div class="flap"></div>
+    <div class="seal">♥</div>
+  </div>
+</div>
+
+<!-- ========== ОСНОВНОЙ САЙТ ========== -->
+<main class="site" id="site">
+  <div class="site-inner">
+
+    <section class="fade-up">
+      <div class="eyebrow">Мы женимся</div>
+      <h1 class="names">Иван<span class="amp">&amp;</span>Анна</h1>
+      <div class="date-big">12 · 09 · 2026</div>
+      <div class="place-small">Загородный клуб «Лесная поляна», Подмосковье</div>
+
+      <div class="timer" id="timer" aria-label="До свадьбы осталось">
+        <div class="cell"><div class="num" id="d">—</div><div class="lab">дней</div></div>
+        <div class="cell"><div class="num" id="h">—</div><div class="lab">часов</div></div>
+        <div class="cell"><div class="num" id="m">—</div><div class="lab">минут</div></div>
+        <div class="cell"><div class="num" id="s">—</div><div class="lab">секунд</div></div>
+      </div>
+    </section>
+
+    <section class="fade-up">
+      <div class="divider"></div>
+      <h2>Наша история</h2>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="when">Весна 2021</div>
+          <div class="what">Познакомились в книжном магазине — оба тянулись к одной и той же полке.</div>
+        </div>
+        <div class="tl-item">
+          <div class="when">Лето 2022</div>
+          <div class="what">Первое путешествие вместе — две недели в горах и ни одного скучного дня.</div>
+        </div>
+        <div class="tl-item">
+          <div class="when">Зима 2025</div>
+          <div class="what">Иван сделал предложение на заснеженной крыше, под звёздами и горячим чаем.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="fade-up">
+      <div class="divider"></div>
+      <h2>Где и когда</h2>
+      <p class="lead">
+        12 сентября 2026 года, начало церемонии в 15:00.<br>
+        Загородный клуб «Лесная поляна», Московская область.<br>
+        Трансфер от станции — по предварительной записи.
+      </p>
+    </section>
+
+    <section class="fade-up">
+      <div class="divider"></div>
+      <h2>Программа дня</h2>
+      <div class="prog">
+        <div class="prog-row"><div class="time">15:00</div><div class="name">Сбор гостей, welcome-напитки</div></div>
+        <div class="prog-row"><div class="time">15:30</div><div class="name">Церемония бракосочетания</div></div>
+        <div class="prog-row"><div class="time">17:00</div><div class="name">Банкет и поздравления</div></div>
+        <div class="prog-row"><div class="time">20:00</div><div class="name">Торт и первый танец</div></div>
+        <div class="prog-row"><div class="time">23:00</div><div class="name">Фейерверк и завершение вечера</div></div>
+      </div>
+    </section>
+
+    <section class="fade-up">
+      <div class="divider"></div>
+      <h2>Дресс-код</h2>
+      <p class="lead">Будем рады, если вы поддержите нашу палитру — тёплые природные оттенки.</p>
+      <div class="palette">
+        <div class="swatch" style="background:#8a6d3b" title="Золото"></div>
+        <div class="swatch" style="background:#d9c9ac" title="Песок"></div>
+        <div class="swatch" style="background:#a9b3a0" title="Шалфей"></div>
+        <div class="swatch" style="background:#7a4a3a" title="Терракота"></div>
+        <div class="swatch" style="background:#3a322b" title="Тёмный шоколад"></div>
+      </div>
+    </section>
+
+    <section class="fade-up">
+      <div class="divider"></div>
+      <h2>Подтвердите присутствие</h2>
+      <div class="rsvp">
+        <form id="rsvpForm">
+          <div>
+            <label for="name">Ваше имя и фамилия</label>
+            <input type="text" id="name" name="name" required placeholder="Иванов Пётр">
+          </div>
+          <div>
+            <label>Вы придёте?</label>
+            <div class="radio-group">
+              <label><input type="radio" name="coming" value="yes" required> Да, конечно</label>
+              <label><input type="radio" name="coming" value="no"> К сожалению, нет</label>
+            </div>
+          </div>
+          <div>
+            <label for="guests">Сколько вас будет (включая вас)</label>
+            <input type="number" id="guests" name="guests" min="1" max="10" value="1">
+          </div>
+          <div>
+            <label for="food">Питание</label>
+            <select id="food" name="food">
+              <option value="any">Любое</option>
+              <option value="veg">Вегетарианское</option>
+              <option value="vegan">Веганское</option>
+              <option value="allergy">Есть аллергии (укажу в комментарии)</option>
+            </select>
+          </div>
+          <div>
+            <label for="comment">Комментарий (аллергии, трансфер, песня)</label>
+            <textarea id="comment" name="comment" rows="3" placeholder="Например: нужен трансфер на двоих"></textarea>
+          </div>
+          <button type="submit">Отправить</button>
+          <div class="form-note">Пожалуйста, подтвердите до 1 августа 2026 года.</div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div class="heart">♥</div>
+      <p>С любовью, Иван и Анна</p>
+    </footer>
+  </div>
+</main>
+
+<script src="js/main.js"></script>
+</body>
+</html>
