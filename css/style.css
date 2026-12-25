@@ -88,7 +88,7 @@ body{
   transform-origin:center bottom;
   transform:
     translateY(calc(var(--p-letter) * -52%))
-    scale(calc(1 + var(--p-grow) * 0.95));
+    scale(calc(1 + var(--p-grow) * 0.65));
   will-change:transform;
 }
 .letter .letter-content{
